@@ -24,6 +24,8 @@
     "wrangler": "^4.166.0"
   },
   "overrides": {
+    "tar": "^8.1.0",
+    "ws": "^8.23.1",
     "archiver": {
       "readdir-glob": "^4.0.0"
     }
